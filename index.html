@@ -118,7 +118,7 @@ h1{margin-top:8px;font-weight:400}
 @keyframes breathe{50%{opacity:.65}}
 .fv-photo img{width:100%;-webkit-mask:linear-gradient(180deg,#000 76%,transparent 100%);mask:linear-gradient(180deg,#000 76%,transparent 100%);filter:drop-shadow(0 0 22px rgba(211,23,47,.5))}
 .fv-photo .fv-shiro{position:absolute;left:-4%;bottom:16%;width:32%;z-index:2;-webkit-mask:none;mask:none;filter:drop-shadow(0 8px 14px rgba(0,0,0,.6));animation:hop 3.4s ease-in-out infinite}
-.fv-photo figcaption{position:absolute;right:-4px;bottom:20%;font-size:var(--min);color:var(--champ-2);text-align:right;line-height:1.45;letter-spacing:.06em;text-shadow:0 1px 8px #000}
+.fv-photo figcaption{position:absolute;z-index:3;right:-4px;bottom:20%;font-size:var(--min);color:var(--champ-2);text-align:right;line-height:1.45;letter-spacing:.06em;text-shadow:0 1px 8px #000}
 .fv-photo figcaption b{display:block;font-family:var(--mincho);font-size:34px;color:#fff;letter-spacing:.12em}
 .act{grid-area:act;margin-top:-30px;position:relative;z-index:2;text-align:center}
 .when{padding:18px 6px 8px;background:rgba(10,6,7,.66);border-block:1px solid rgba(217,188,134,.55)}
@@ -140,7 +140,7 @@ h1{margin-top:8px;font-weight:400}
   .t2{padding-left:0}
   .catch{font-size:50px}
   .fv-photo{align-self:end;width:100%;max-width:500px;margin:0 0 -44px auto}
-  .fv-photo figcaption{right:auto;left:-8px;bottom:26%;text-align:left}
+  .fv-photo figcaption{right:2%;left:auto;bottom:16%;text-align:right}
   .act{margin-top:26px;text-align:left;max-width:600px}
   .when{padding:18px 20px 8px}
   .when strong{justify-content:flex-start;gap:26px}
@@ -226,12 +226,12 @@ h1{margin-top:8px;font-weight:400}
 @media(min-width:900px){
   .dpanel{display:grid;grid-template-columns:1.1fr 1fr}
   .dvis{aspect-ratio:auto;min-height:620px}
-  .dvis::after{background:linear-gradient(90deg,rgba(10,6,7,0) 60%,#120608 100%),linear-gradient(180deg,rgba(10,6,7,.7),rgba(10,6,7,0) 30%)}
+  .dvis::after{background:linear-gradient(90deg,rgba(10,6,7,0) 93%,#120608 100%),linear-gradient(180deg,rgba(10,6,7,.7),rgba(10,6,7,0) 30%)}
   .dbody{margin:0;padding:48px 40px 40px 10px;display:flex;flex-direction:column;justify-content:center}
   .dhead{left:28px;top:24px}
   .dpanel.rev{grid-template-columns:1fr 1.1fr}
   .dpanel.rev .dvis{order:2}
-  .dpanel.rev .dvis::after{background:linear-gradient(270deg,rgba(10,6,7,0) 60%,#120608 100%),linear-gradient(180deg,rgba(10,6,7,.7),rgba(10,6,7,0) 30%)}
+  .dpanel.rev .dvis::after{background:linear-gradient(270deg,rgba(10,6,7,0) 93%,#120608 100%),linear-gradient(180deg,rgba(10,6,7,.7),rgba(10,6,7,0) 30%)}
   .dpanel.rev .dbody{padding:48px 10px 40px 40px}
 }
 
